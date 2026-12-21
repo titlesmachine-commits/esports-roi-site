@@ -1,0 +1,51 @@
+/* ESports ROI site — Bowl ROI styling, plain CSS, no frameworks. */
+:root{
+  --navy:#071833;--green:#3DDE78;--green-ink:#0A7A3A;
+  --ink:#0b1b36;--muted:#4a5a75;--soft:#eef3f9;--line:#dbe3ee;--bg:#f2f4f8;--white:#fff;
+  --head:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 var(--body);color:var(--ink);background:var(--bg);min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--green-ink)}
+h1,h2,h3{font-family:var(--head);font-weight:800;line-height:1.15;letter-spacing:-.01em}
+h1{font-size:clamp(2rem,7vw,2.8rem);margin:0 0 .4rem}
+h2{font-size:1.35rem;margin:2rem 0 .5rem}
+h3{font-size:1.08rem;margin:1.3rem 0 .3rem}
+p{margin:.5rem 0}
+code{background:var(--soft);padding:.1em .35em;border-radius:6px;font-size:.92em}
+.wrap{width:100%;max-width:760px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+
+.top{position:sticky;top:0;z-index:50;background:rgba(7,24,51,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:60px;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:800 1.15rem var(--head)}
+.logo{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:var(--green);color:var(--navy);font-weight:800}
+.nav{display:flex;gap:2px;flex-wrap:wrap}
+.nav a{color:#cfdcf2;text-decoration:none;font-size:.95rem;font-weight:600;padding:7px 10px;border-radius:999px}
+.nav a:hover,.nav a[aria-current]{color:#fff;background:rgba(255,255,255,.1)}
+
+main{flex:1;padding-top:28px;padding-bottom:48px}
+.meta{color:var(--muted);font-size:.95rem}
+main > p, main > ul{max-width:68ch}
+.card,.hero-card{background:var(--white);border-radius:20px;padding:22px 24px;box-shadow:0 1px 2px rgba(7,24,51,.06),0 6px 20px rgba(7,24,51,.05)}
+.hero-card{background:radial-gradient(600px 300px at 90% 0%,rgba(61,222,120,.18),transparent 60%),var(--navy);color:#fff;padding:36px 28px}
+.hero-card h1{color:#fff;font-size:clamp(2.6rem,12vw,4.2rem)}
+.hero-card .tag{font-size:1.25rem;color:#dbe6fa;font-weight:500}
+.hero-card .lead{color:#c3d2ec;max-width:56ch}
+.eyebrow{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:0 0 8px}
+.bar{display:block;width:84px;height:7px;border-radius:7px;background:var(--green);margin:14px 0 16px}
+.cards{display:grid;gap:16px;margin-top:20px}
+.cards h2{margin:0 0 .4rem;font-size:1.15rem}
+.cards p{margin:0;color:var(--muted)}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.links{margin-top:28px}
+.contact{margin:20px 0}
+.contact h2{margin-top:0}
+
+.foot{background:var(--navy);color:#b8c9e6;padding:24px 0}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;align-items:center}
+.foot nav a{color:#cfdcf2;text-decoration:none;margin-right:12px}
+.foot nav a:hover{color:#fff}
+.foot small{font-size:.9rem}
